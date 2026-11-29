@@ -1,6 +1,6 @@
 <div align="center">
 
-\# 🚀 Manzil Drop — India Moves On
+# 🚀 Manzil Drop — India Moves On
 
 &#x20;
 
@@ -20,11 +20,11 @@
 
 </div>
 
-\---
+---
 
 &#x20;
 
-\## 📖 About
+## 📖 About
 
 &#x20;
 
@@ -36,29 +36,29 @@ No build step, no backend, no dependencies to install. Open `index.html` and it 
 
 &#x20;
 
-\## ✨ Features
+## ✨ Features
 
 &#x20;
 
-\- 📍 \*\*Ride search box\*\* with pickup \& drop validation
+- 📍 \*\*Ride search box\*\* with pickup \& drop validation
 
-\- 🛵 \*\*8 service cards\*\* (Bike, Auto, Auto Share, Parcel, Cab Economy, Cab Premium, Metro Ticket, Travel), generated dynamically from a JS array
+- 🛵 \*\*8 service cards\*\* (Bike, Auto, Auto Share, Parcel, Cab Economy, Cab Premium, Metro Ticket, Travel), generated dynamically from a JS array
 
-\- 💬 \*\*Custom popup modal\*\* used across the whole site instead of ugly `alert()` boxes
+- 💬 \*\*Custom popup modal\*\* used across the whole site instead of ugly `alert()` boxes
 
-\- 🍔 \*\*Slide-in side menu\*\* (About, Safety, Careers, Blog)
+- 🍔 \*\*Slide-in side menu\*\* (About, Safety, Careers, Blog)
 
-\- 🧑‍✈️ \*\*Captain section\*\* ("Flexible Hours \& High Earnings") for driver signups
+- 🧑‍✈️ \*\*Captain section\*\* ("Flexible Hours \& High Earnings") for driver signups
 
-\- 🛡️ \*\*Safety section\*\* with call-to-action
+- 🛡️ \*\*Safety section\*\* with call-to-action
 
-\- 📱 \*\*Get the App\*\* cards for Rider \& Captain apps (Play Store / App Store badges)
+- 📱 \*\*Get the App\*\* cards for Rider \& Captain apps (Play Store / App Store badges)
 
-\- 🎨 \*\*Smooth hover animations\*\*, sticky navbar, rounded modern UI
+- 🎨 \*\*Smooth hover animations\*\*, sticky navbar, rounded modern UI
 
-\- 📱 \*\*Fully responsive\*\*, mobile-first with Tailwind utilities
+- 📱 \*\*Fully responsive\*\*, mobile-first with Tailwind utilities
 
-\## 🛠️ Tech Stack
+## 🛠️ Tech Stack
 
 &#x20;
 
@@ -68,17 +68,17 @@ No build step, no backend, no dependencies to install. Open `index.html` and it 
 
 | HTML5 | Page structure |
 
-| \[Tailwind CSS](https://tailwindcss.com/) (CDN) | Styling \& responsiveness |
+| [Tailwind CSS](https://tailwindcss.com/) (CDN) | Styling \& responsiveness |
 
 | Vanilla JavaScript | Popup, menu, form validation, dynamic cards |
 
-| \[Font Awesome 6](https://fontawesome.com/) | Icons |
+| [Font Awesome 6](https://fontawesome.com/) | Icons |
 
-| \[Google Fonts: Montserrat](https://fonts.google.com/specimen/Montserrat) | Typography |
+| [Google Fonts: Montserrat](https://fonts.google.com/specimen/Montserrat) | Typography |
 
 &#x20;
 
-\## 📁 Project Structure
+## 📁 Project Structure
 
 &#x20;
 
@@ -120,11 +120,11 @@ manzil-drop/
 
 &#x20;
 
-\## 🚀 Getting Started
+## 🚀 Getting Started
 
 &#x20;
 
-\### Option 1: Just open it
+### Option 1: Just open it
 
 ```bash
 
@@ -132,7 +132,7 @@ git clone https://github.com/<your-username>/manzil-drop.git
 
 cd manzil-drop
 
-\# double-click index.html, or:
+# double-click index.html, or:
 
 open index.html        # macOS
 
@@ -144,17 +144,17 @@ xdg-open index.html    # Linux
 
 &#x20;
 
-\### Option 2: Local server (recommended)
+### Option 2: Local server (recommended)
 
 ```bash
 
-\# Python
+# Python
 
 python -m http.server 5500
 
 &#x20;
 
-\# or Node
+# or Node
 
 npx serve .
 
@@ -168,7 +168,7 @@ Then visit \*\*http://localhost:5500\*\*.
 
 &#x20;
 
-\## 🎛️ Customization
+## 🎛️ Customization
 
 &#x20;
 
@@ -196,37 +196,37 @@ Then visit \*\*http://localhost:5500\*\*.
 
 &#x20;
 
-\## 🗺️ Roadmap
+## 🗺️ Roadmap
 
 &#x20;
 
-\- \[ ] Real maps + location autocomplete (Google Maps / Mapbox / OlaMaps API)
+- \[ ] Real maps + location autocomplete (Google Maps / Mapbox / OlaMaps API)
 
-\- \[ ] Fare estimator
+- \[ ] Fare estimator
 
-\- \[ ] Backend for booking \& captain registration
+- \[ ] Backend for booking \& captain registration
 
-\- \[ ] Login / OTP authentication
+- \[ ] Login / OTP authentication
 
-\- \[ ] Multi-language support (Hindi, English, etc.)
+- \[ ] Multi-language support (Hindi, English, etc.)
 
-\- \[ ] Dark mode
+- \[ ] Dark mode
 
-\- \[ ] Actual app store links once apps are live
+- \[ ] Actual app store links once apps are live
 
 \## ⚠️ Known Issues / Notes
 
 &#x20;
 
-\- Service icons currently load from an external CDN (`content-cus.rapido.bike`). \*\*Replace these with your own assets\*\* before any public/commercial launch, since third-party hotlinking can break anytime and may raise branding/legal issues.
+- Service icons currently load from an external CDN (`content-cus.rapido.bike`). \*\*Replace these with your own assets\*\* before any public/commercial launch, since third-party hotlinking can break anytime and may raise branding/legal issues.
 
-\- Image filenames contain spaces and double extensions (e.g. `bike.png.png`). Renaming them to clean names (`bike.png`, `car-share.png`) is recommended.
+- Image filenames contain spaces and double extensions (e.g. `bike.png.png`). Renaming them to clean names (`bike.png`, `car-share.png`) is recommended.
 
-\- This is a \*\*UI demo only\*\*. Booking, payments and app features are not functional.
+- This is a \*\*UI demo only\*\*. Booking, payments and app features are not functional.
 
-\- Tailwind via CDN is meant for prototyping; use the Tailwind CLI/build for production.
+- Tailwind via CDN is meant for prototyping; use the Tailwind CLI/build for production.
 
-\## 🤝 Contributing
+## 🤝 Contributing
 
 &#x20;
 
@@ -244,7 +244,7 @@ Contributions are welcome!
 
 5\. Open a Pull Request
 
-\## 📄 License
+## 📄 License
 
 &#x20;
 
@@ -252,7 +252,7 @@ Distributed under the MIT License. See `LICENSE` for more information.
 
 &#x20;
 
-\## 👨‍💻 Author
+## 👨‍💻 Author
 
 &#x20;
 
@@ -260,7 +260,7 @@ Distributed under the MIT License. See `LICENSE` for more information.
 
 &#x20;
 
-\---
+---
 
 &#x20;
 
