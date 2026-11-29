@@ -4,11 +4,11 @@
 
 &#x20;
 
-\*\*A bold, responsive landing page for a ride-hailing platform: bikes, autos, cabs, parcels \& more.\*\*
+**A bold, responsive landing page for a ride-hailing platform: bikes, autos, cabs, parcels \& more.\*\*
 
 &#x20;
 
-!\[HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge\&logo=html5\&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge\&logo=html5\&logoColor=white)
 
 !\[Tailwind CSS](https://img.shields.io/badge/Tailwind\_CSS-06B6D4?style=for-the-badge\&logo=tailwindcss\&logoColor=white)
 
